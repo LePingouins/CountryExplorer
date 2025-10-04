@@ -1,0 +1,1 @@
+Country Explorer is an Android app built with Kotlin and Jetpack Compose. Its goal is to let users browse, view details, and favorite countries using a local dataset (countries.json). It’s like a mini encyclopedia of countries.
